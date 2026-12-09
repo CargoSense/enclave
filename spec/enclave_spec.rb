@@ -308,7 +308,7 @@ RSpec.describe Enclave do
   describe "tool identity is fixed at registration" do
     # The host must only ever be asked to run a tool under the name it was
     # exposed as, whatever name sandbox code used to call it, and never a name
-    # that was not exposed at all (Paraxial.io finding, 2026-11-16).
+    # that was not exposed at all.
     module IdentityTools
       def json_parse(s)
         "parsed:#{s}"
